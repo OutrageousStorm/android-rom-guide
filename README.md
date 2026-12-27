@@ -117,14 +117,16 @@ fastboot reboot
 
 | Device | Codename | Bootloader | Magisk | KernelSU | LineageOS | GrapheneOS |
 |---|---|---|---|---|---|---|
-| Pixel 5 | redfin | ✅ | ✅ | ✅ | ✅ 22.2 | ✅ |
-| Pixel 6 | oriole | ✅ | ✅ | ✅ | ✅ 22.2 | ✅ |
-| Pixel 6 Pro | raven | ✅ | ✅ | ✅ | ✅ 22.2 | ✅ |
+| Pixel 5 | redfin | ✅ | ✅ | ✅ | ✅ 22.2 | End of life |
+| Pixel 6 | oriole | ✅ | ✅ | ✅ | ✅ 22.2 | Extended support |
+| Pixel 6 Pro | raven | ✅ | ✅ | ✅ | ✅ 22.2 | Extended support |
 | Pixel 7 | panther | ✅ | ✅ | ✅ | ✅ 22.2 | ✅ |
 | Pixel 7 Pro | cheetah | ✅ | ✅ | ✅ | ✅ 22.2 | ✅ |
 | Pixel 8 | shiba | ✅ | ✅ | ✅ | ✅ 22.2 | ✅ |
 | Pixel 8 Pro | husky | ✅ | ✅ | ✅ | ✅ 22.2 | ✅ |
 | Pixel 9 | tokay | ✅ | ✅ | ✅ | ✅ 22.2 | ✅ |
+
+GrapheneOS extended support is a temporary transition and does not provide complete security updates. Check the [official supported-device list](https://grapheneos.org/faq#device-support) before choosing a phone. For a table of minimum support dates, see [Secure OS: GrapheneOS supported devices](https://secure-os.org/articles/grapheneos-supported-devices/) (contains disclosed affiliate links).
 
 📄 **Detailed guides:** [devices/pixel/](devices/pixel/)
 
